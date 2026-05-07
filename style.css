@@ -1,0 +1,62 @@
+/* Tic Tac Toe board styling */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #1e1e1e;
+  color: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1 {
+  margin-top: 20px;
+  font-size: 2.5rem;
+}
+
+#status {
+  margin: 15px 0;
+  font-size: 1.2rem;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.cell {
+  background: #2b2b2b;
+  border: none;
+  font-size: 2.5rem;
+  color: #61dafb;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.cell:hover {
+  background: #3a3a3a;
+}
+
+.cell:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+#reset {
+  padding: 8px 16px;
+  font-size: 1rem;
+  background: #61dafb;
+  border: none;
+  color: #1e1e1e;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+#reset:hover {
+  background: #52b8e6;
+}
